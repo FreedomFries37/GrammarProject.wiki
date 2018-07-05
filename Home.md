@@ -1,7 +1,7 @@
 Welcome to the GrammarProject wiki!
 
 ### Important Links
-* Downloads
+* [Downloads](https://github.com/FreedomFries37/GrammarProject/wiki/Downloads)
 * How to
 
 ### Info
