@@ -26,3 +26,5 @@ STRING: 89'  STACK: <number>$(local:0)
 STRING: '    STACK: $(local:0)  
 STRING: '    STACK: '  
 STRING:      STACK:  
+
+_Sidenote_: the given function could also be written as <char:local(x)><number>$(local:x)
