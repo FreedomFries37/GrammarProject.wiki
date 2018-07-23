@@ -9,5 +9,5 @@ Saves all terminals caught in the rule reference as a variable that can be calle
 ### gAdd(<string>) 
 Adds all terminals caught in the rule reference to a predefined group
   
-###existsIn(<string>)
+### existsIn(<string>)
 Modifies the output of boolean output of the parse, where even if it is successfully parsed, if the caught terminals do not already exist in the group specified, the parse counts as failed
